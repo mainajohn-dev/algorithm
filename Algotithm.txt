@@ -1,0 +1,16 @@
+length = 0
+words = 1
+vowels = 0
+
+For each character in the sentence:
+    length = length + 1
+
+    If character is a space:
+        words = words + 1
+
+    If character is a vowel:
+        vowels = vowels + 1
+
+Print length
+Print words
+Print vowels
